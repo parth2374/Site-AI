@@ -38,9 +38,9 @@ const CodeView = () => {
 		id && GetFiles()
 	}, [id])
 
-	useEffect(() => {
+	/* useEffect(() => {
 		setActiveTab('preview')
-	}, [action])
+	}, [action]) */
 
 	const GetFiles = async () => {
 		setLoading(true)
