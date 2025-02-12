@@ -39,7 +39,7 @@ const Hero = () => {
 		setMessages(msg)
 
 		const workspaceId = await CreateWorkspace({
-			user: userDetail._id,
+			user: userDetail?._id,
 			messages: [msg]
 		})
 
